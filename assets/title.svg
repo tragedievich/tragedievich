@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+  <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#c99a5b"/>
+    <stop offset=".35" stop-color="#f3d9a8"/>
+    <stop offset=".5" stop-color="#fffaf0"/>
+    <stop offset=".65" stop-color="#f3d9a8"/>
+    <stop offset="1" stop-color="#c99a5b"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#f3d9a8" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#f3d9a8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="line" x1="0" x2="1">
+    <stop offset="0" stop-color="#f3d9a8" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#f3d9a8"/>
+    <stop offset="1" stop-color="#f3d9a8" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<style>
+  .t { font-family:Georgia,'Palatino Linotype','Book Antiqua',Palatino,'Times New Roman',serif; font-style:italic; font-size:150px; letter-spacing:6px; }
+  .stroke { fill:none; stroke:#f3d9a8; stroke-width:1.4; stroke-dasharray:1400; stroke-dashoffset:1400;
+            animation: draw 3.2s cubic-bezier(.6,.1,.3,1) forwards, outline 1.6s 3s ease forwards; }
+  @keyframes draw { to { stroke-dashoffset:0 } }
+  @keyframes outline { to { stroke-opacity:.25 } }
+  .fill { fill:url(#gold); opacity:0; animation: appear 1.8s 2.2s ease forwards; }
+  @keyframes appear { to { opacity:1 } }
+  .halo { opacity:0; animation: appear 2.5s 2.5s ease forwards, pulse 6s 5s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity:.7 } 50% { opacity:1 } }
+  .under { transform-origin:600px 0; transform:scaleX(0); animation: grow 1.6s 3.4s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes grow { to { transform:scaleX(1) } }
+  .dust { fill:#f3d9a8; opacity:0; animation: float 9s linear infinite; }
+  @keyframes float {
+    0%   { opacity:0; transform:translate(0,20px) }
+    20%  { opacity:.7 }
+    80%  { opacity:.35 }
+    100% { opacity:0; transform:translate(18px,-70px) } }
+  .spark { fill:#fffaf0; opacity:0; transform:scale(.2); animation: twinkle 7s ease-in-out infinite; }
+  @keyframes twinkle { 0%,86%,100% { opacity:0; transform:scale(.2) rotate(0) } 92% { opacity:1; transform:scale(1) rotate(45deg) } }
+</style>
+<rect width="1200" height="320" rx="20" fill="#0d1117"/>
+<ellipse class="halo" cx="600" cy="168" rx="460" ry="120" fill="url(#halo)"/>
+<g filter="url(#soft)"><circle cx="728" cy="238" r="1" class="dust" style="animation-delay:-7.56s;animation-duration:10.88s"/><circle cx="339" cy="72" r="1.3" class="dust" style="animation-delay:-1.02s;animation-duration:9.35s"/><circle cx="336" cy="191" r="1.3" class="dust" style="animation-delay:-0.12s;animation-duration:8.08s"/><circle cx="371" cy="280" r="2.2" class="dust" style="animation-delay:-1.44s;animation-duration:10.99s"/><circle cx="224" cy="208" r="1.3" class="dust" style="animation-delay:-1.19s;animation-duration:11.86s"/><circle cx="86" cy="246" r="1.3" class="dust" style="animation-delay:-7.85s;animation-duration:8.45s"/><circle cx="1080" cy="189" r="1.3" class="dust" style="animation-delay:-1.64s;animation-duration:11.84s"/><circle cx="285" cy="292" r="2.2" class="dust" style="animation-delay:-2.69s;animation-duration:8.81s"/><circle cx="253" cy="95" r="1" class="dust" style="animation-delay:-2.99s;animation-duration:11.09s"/><circle cx="690" cy="203" r="1.6" class="dust" style="animation-delay:-0.59s;animation-duration:8.78s"/><circle cx="398" cy="227" r="1.3" class="dust" style="animation-delay:-4.33s;animation-duration:10.52s"/><circle cx="139" cy="294" r="1" class="dust" style="animation-delay:-8.54s;animation-duration:8.79s"/><circle cx="500" cy="192" r="2.2" class="dust" style="animation-delay:-3.30s;animation-duration:9.89s"/><circle cx="89" cy="71" r="1.3" class="dust" style="animation-delay:-5.61s;animation-duration:11.77s"/><circle cx="204" cy="119" r="2.2" class="dust" style="animation-delay:-3.10s;animation-duration:8.77s"/><circle cx="626" cy="246" r="1" class="dust" style="animation-delay:-5.31s;animation-duration:10.90s"/><circle cx="462" cy="131" r="2.2" class="dust" style="animation-delay:-8.51s;animation-duration:7.46s"/><circle cx="434" cy="207" r="1.3" class="dust" style="animation-delay:-3.06s;animation-duration:11.62s"/><circle cx="647" cy="135" r="1.6" class="dust" style="animation-delay:-2.76s;animation-duration:10.99s"/><circle cx="732" cy="233" r="1.6" class="dust" style="animation-delay:-8.97s;animation-duration:7.81s"/><circle cx="130" cy="297" r="2.2" class="dust" style="animation-delay:-0.29s;animation-duration:10.70s"/><circle cx="438" cy="120" r="2.2" class="dust" style="animation-delay:-1.31s;animation-duration:11.90s"/><circle cx="744" cy="252" r="1.6" class="dust" style="animation-delay:-7.55s;animation-duration:7.65s"/><circle cx="841" cy="288" r="2.2" class="dust" style="animation-delay:-0.96s;animation-duration:9.17s"/><circle cx="235" cy="263" r="1.6" class="dust" style="animation-delay:-1.27s;animation-duration:11.61s"/><circle cx="725" cy="101" r="2.2" class="dust" style="animation-delay:-8.64s;animation-duration:10.44s"/><circle cx="410" cy="126" r="2.2" class="dust" style="animation-delay:-3.63s;animation-duration:7.73s"/><circle cx="472" cy="297" r="1.3" class="dust" style="animation-delay:-5.64s;animation-duration:9.50s"/><circle cx="432" cy="81" r="1.6" class="dust" style="animation-delay:-4.64s;animation-duration:9.74s"/><circle cx="603" cy="75" r="1.6" class="dust" style="animation-delay:-6.25s;animation-duration:10.32s"/><circle cx="870" cy="147" r="1.6" class="dust" style="animation-delay:-7.52s;animation-duration:8.32s"/><circle cx="1100" cy="232" r="1.6" class="dust" style="animation-delay:-5.85s;animation-duration:9.90s"/><circle cx="92" cy="191" r="1.6" class="dust" style="animation-delay:-2.93s;animation-duration:8.37s"/><circle cx="380" cy="180" r="1.6" class="dust" style="animation-delay:-3.13s;animation-duration:10.22s"/><circle cx="847" cy="259" r="1.6" class="dust" style="animation-delay:-8.30s;animation-duration:7.86s"/><circle cx="982" cy="168" r="1.6" class="dust" style="animation-delay:-8.61s;animation-duration:9.59s"/><circle cx="631" cy="100" r="1.6" class="dust" style="animation-delay:-8.44s;animation-duration:9.39s"/><circle cx="799" cy="233" r="2.2" class="dust" style="animation-delay:-1.55s;animation-duration:10.90s"/><circle cx="684" cy="220" r="2.2" class="dust" style="animation-delay:-2.72s;animation-duration:9.77s"/><circle cx="982" cy="125" r="1" class="dust" style="animation-delay:-1.76s;animation-duration:9.93s"/><circle cx="729" cy="103" r="1.3" class="dust" style="animation-delay:-5.68s;animation-duration:7.21s"/><circle cx="570" cy="114" r="1" class="dust" style="animation-delay:-8.03s;animation-duration:7.55s"/><circle cx="1087" cy="176" r="1" class="dust" style="animation-delay:-3.74s;animation-duration:8.76s"/><circle cx="769" cy="77" r="1.3" class="dust" style="animation-delay:-2.14s;animation-duration:11.52s"/><circle cx="81" cy="157" r="1.6" class="dust" style="animation-delay:-7.70s;animation-duration:11.33s"/><circle cx="796" cy="191" r="1" class="dust" style="animation-delay:-4.95s;animation-duration:8.51s"/></g>
+<text x="600" y="200" text-anchor="middle" class="t fill" filter="url(#glow)">tragedia</text>
+<text x="600" y="200" text-anchor="middle" class="t stroke">tragedia</text>
+<rect class="under" x="380" y="238" width="440" height="1.4" fill="url(#line)"/>
+<g transform="translate(318,92)"><path class="spark" style="animation-delay:3.2s" d="M0,-9 L2,-2 L9,0 L2,2 L0,9 L-2,2 L-9,0 L-2,-2 Z"/></g><g transform="translate(884,118)"><path class="spark" style="animation-delay:4.6s" d="M0,-9 L2,-2 L9,0 L2,2 L0,9 L-2,2 L-9,0 L-2,-2 Z"/></g><g transform="translate(838,236)"><path class="spark" style="animation-delay:6.1s" d="M0,-9 L2,-2 L9,0 L2,2 L0,9 L-2,2 L-9,0 L-2,-2 Z"/></g><g transform="translate(372,238)"><path class="spark" style="animation-delay:7.4s" d="M0,-9 L2,-2 L9,0 L2,2 L0,9 L-2,2 L-9,0 L-2,-2 Z"/></g>
+</svg>
