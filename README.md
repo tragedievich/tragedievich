@@ -2,7 +2,7 @@
   <img src="https://i.pinimg.com/736x/1f/19/3a/1f193a8e24d1f579149b9a064bb0d315.jpg" width="100%" alt="tragedievich">
 </p>
 
-<h3 align="center">hi, i'm Leon 👋</h3>
+<h3 align="center">моряк, моряк почему ты грустишь?</h3>
 <p align="center">17 y/o developer • Java first, everything else when needed</p>
 
 <p align="center">
