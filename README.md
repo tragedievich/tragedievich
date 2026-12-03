@@ -2,89 +2,26 @@
   <img src="https://i.pinimg.com/736x/1f/19/3a/1f193a8e24d1f579149b9a064bb0d315.jpg" width="100%" alt="tragedievich">
 </p>
 
-<h3 align="center">17-year-old developer • Java Developer</h3>
+<h3 align="center">hi, i'm Leon 👋</h3>
+<p align="center">17 y/o developer • Java first, everything else when needed</p>
 
 <p align="center">
-  Building things with code and exploring different areas of software development.
+  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,cpp,cs,c,py&theme=dark" alt="stack" />
 </p>
 
----
+### projects
 
-### about
-
-**G'day, my name is Leon I'm a** **17-year-old developer and Java is my primary programming language**.
-
-I also work with **JavaScript, TypeScript, HTML, CSS, C++, C, and Python**.
-
-I enjoy creating software, experimenting with different technologies, and turning ideas into working projects.
-
----
-
-### languages & technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,py,js,ts,html,css,cpp,cs,c&theme=dark" alt="languages" />
-</p>
-
-* ☕ **Java** — primary language
-* 🟨 **JavaScript**
-* 🔷 **TypeScript**
-* 🌐 **HTML / CSS**
-* ⚙️ **C++ / С# / C**
-* 🐍 **Python**
-
----
-
-### featured projects
-
-#### Autumn 1.21.4
-
-**ReallyWorld Staff Mod**
-
-A Minecraft modification created for the **ReallyWorld 1.21.4** environment.
-
-* Java
-* Minecraft mod development
-* Custom utilities and functionality
-
----
-
-#### GlowESP 1.16.5
-
-**Minecraft modification for 1.16.5**
-
-A Java-based project focused on rendering and visual functionality inside Minecraft.
-
-* Java
-* Minecraft 1.16.5
-* Rendering / visual systems
-
----
+| project | about |
+|---|---|
+| **Autumn** `1.21.4` | staff mod for ReallyWorld |
+| **GlowESP** `1.16.5` | rendering & visuals mod for Minecraft |
 
 ### contact
 
-<p align="left">
-  <a href="https://vk.ru/teract">
-    <img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
-  </a>
-  <a href="https://t.me/encryptes">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-</p>
-
----
+<a href="https://vk.ru/teract"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
+<a href="https://t.me/encryptes"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tragedia&show_icons=true&theme=dark&hide_border=true" height="170">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tragedia&theme=dark&hide_border=true" height="170">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tragedia&layout=compact&theme=dark&hide_border=true" height="170">
-</p>
-
----
-
-<p align="center">
-  <i>code • build • experiment</i>
+  <img src="https://github-readme-stats.vercel.app/api?username=tragedia&show_icons=true&theme=dark&hide_border=true" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tragedia&layout=compact&theme=dark&hide_border=true" height="150">
 </p>
