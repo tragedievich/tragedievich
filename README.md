@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">моряк, моряк почему ты грустишь?</h3>
-<p align="center">17 y/o developer • Java first, everything else when needed</p>
+<p align="center">java developer</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,cpp,cs,c,py&theme=dark" alt="stack" />
