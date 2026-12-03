@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://images-ext-1.discordapp.net/external/XXGzPOUii3FIWxkJCAetl885y853rknQhm2Q7ms0_h4/https/static.klipy.com/ii/e293a233a303a98e471f78d04e13a1b0/16/3a/UmsYazkVPiD8DvPOM7JL.mp4" width="100%" alt="tragedievich">
+  <img src="https://static2.klipy.com/ii/e293a233a303a98e471f78d04e13a1b0/16/3a/sNMTlfge.gif" width="100%" alt="tragedievich">
 </p>
 
 <h3 align="center">моряк, моряк почему ты грустишь?</h3>
